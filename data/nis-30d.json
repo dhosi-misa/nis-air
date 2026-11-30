@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T08:15:32.440Z",
+  "generated_at_utc": "2026-11-30T21:28:24.430Z",
   "timezone": "Europe/Belgrade",
   "period_days": 30,
   "source": "SEPA / Kosava Open Data API",
@@ -2863,64 +2863,64 @@
       "date": "2026-11-30",
       "date_label": "ponedeljak, 30. novembar",
       "indicator": {
-        "key": "acceptable",
-        "label": "Prihvatljiv",
-        "rank": 1,
+        "key": "moderate",
+        "label": "Umeren",
+        "rank": 2,
         "pollutant": "PM2.5",
-        "value": 11.704666666667,
+        "value": 20.157666666667,
         "station_id": "106"
       },
       "pollutants": {
         "PM10": {
-          "value": 14.152333333333,
+          "value": 28.470333333333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 20,
-          "time_local": "09:00",
-          "station_id": "106",
-          "station_name": "Niš Dimitrija Leka",
+          "samples": 67,
+          "time_local": "15:00",
+          "station_id": "38",
+          "station_name": "Niš IZJZ Niš",
           "data_status": "preliminary",
           "category": {
-            "key": "good",
-            "label": "Dobar",
-            "rank": 0
+            "key": "acceptable",
+            "label": "Prihvatljiv",
+            "rank": 1
           }
         },
         "PM2.5": {
-          "value": 11.704666666667,
+          "value": 20.157666666667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 20,
-          "time_local": "09:00",
+          "samples": 68,
+          "time_local": "21:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
           "data_status": "preliminary",
           "category": {
-            "key": "acceptable",
-            "label": "Prihvatljiv",
-            "rank": 1
+            "key": "moderate",
+            "label": "Umeren",
+            "rank": 2
           }
         },
         "NO2": {
-          "value": 11.648904224141,
+          "value": 29.0091285,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 30,
-          "time_local": "08:00",
-          "station_id": "106",
-          "station_name": "Niš Dimitrija Leka",
+          "samples": 90,
+          "time_local": "15:00",
+          "station_id": "38",
+          "station_name": "Niš IZJZ Niš",
           "data_status": "preliminary",
           "category": {
-            "key": "acceptable",
-            "label": "Prihvatljiv",
-            "rank": 1
+            "key": "moderate",
+            "label": "Umeren",
+            "rank": 2
           }
         },
         "SO2": {
           "value": 6.7488716315428,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 29,
+          "samples": 89,
           "time_local": "08:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
@@ -2932,27 +2932,28 @@
           }
         },
         "O3": {
-          "value": 58.2141,
+          "value": 61.749666277568,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 30,
-          "time_local": "04:00",
-          "station_id": "37",
-          "station_name": "Niš O.š. Sveti Sava",
+          "samples": 69,
+          "time_local": "12:00",
+          "station_id": "106",
+          "station_name": "Niš Dimitrija Leka",
           "data_status": "preliminary",
           "category": {
-            "key": "good",
-            "label": "Dobar",
-            "rank": 0
+            "key": "acceptable",
+            "label": "Prihvatljiv",
+            "rank": 1
           }
         }
       },
       "stations_with_data": [
         "36",
         "37",
-        "106"
+        "106",
+        "38"
       ],
-      "observation_count": 129,
+      "observation_count": 383,
       "data_status": "preliminary"
     }
   ]
