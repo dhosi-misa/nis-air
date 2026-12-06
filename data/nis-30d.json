@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T03:57:17.431Z",
+  "generated_at_utc": "2026-12-06T13:26:48.750Z",
   "timezone": "Europe/Belgrade",
   "period_days": 30,
   "source": "SEPA / Kosava Open Data API",
@@ -2872,13 +2872,13 @@
       },
       "pollutants": {
         "PM10": {
-          "value": 28.113166666667,
+          "value": 33.604833333333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 15,
-          "time_local": "00:00",
-          "station_id": "106",
-          "station_name": "Niš Dimitrija Leka",
+          "samples": 45,
+          "time_local": "13:00",
+          "station_id": "38",
+          "station_name": "Niš IZJZ Niš",
           "data_status": "preliminary",
           "category": {
             "key": "acceptable",
@@ -2890,7 +2890,7 @@
           "value": 27.017333333333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 15,
+          "samples": 45,
           "time_local": "00:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
@@ -2902,13 +2902,13 @@
           }
         },
         "NO2": {
-          "value": 11.214792353884,
+          "value": 16.897283333333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 20,
-          "time_local": "00:00",
-          "station_id": "106",
-          "station_name": "Niš Dimitrija Leka",
+          "samples": 60,
+          "time_local": "12:00",
+          "station_id": "37",
+          "station_name": "Niš O.š. Sveti Sava",
           "data_status": "preliminary",
           "category": {
             "key": "acceptable",
@@ -2920,7 +2920,7 @@
           "value": 21.430270583333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 20,
+          "samples": 59,
           "time_local": "02:00",
           "station_id": "36",
           "station_name": "Kamenički Vis EMEP",
@@ -2932,11 +2932,11 @@
           }
         },
         "O3": {
-          "value": 35.038200251261,
+          "value": 38.131534830729,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 15,
-          "time_local": "02:00",
+          "samples": 45,
+          "time_local": "12:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
           "data_status": "preliminary",
@@ -2953,7 +2953,7 @@
         "38",
         "106"
       ],
-      "observation_count": 85,
+      "observation_count": 254,
       "data_status": "preliminary"
     }
   ]
