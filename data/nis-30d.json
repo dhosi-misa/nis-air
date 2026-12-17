@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T07:16:16.728Z",
+  "generated_at_utc": "2026-12-17T14:25:14.268Z",
   "timezone": "Europe/Belgrade",
   "period_days": 30,
   "source": "SEPA / Kosava Open Data API",
@@ -2866,31 +2866,31 @@
         "key": "very-polluted",
         "label": "Veoma zagađen",
         "rank": 4,
-        "pollutant": "PM2.5",
-        "value": 124.71066666667,
+        "pollutant": "PM10",
+        "value": 239.62333333333,
         "station_id": "38"
       },
       "pollutants": {
         "PM10": {
-          "value": 153.76666666667,
+          "value": 239.62333333333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 27,
-          "time_local": "00:00",
+          "samples": 48,
+          "time_local": "15:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
           "data_status": "preliminary",
           "category": {
-            "key": "polluted",
-            "label": "Zagađen",
-            "rank": 3
+            "key": "very-polluted",
+            "label": "Veoma zagađen",
+            "rank": 4
           }
         },
         "PM2.5": {
           "value": 124.71066666667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 27,
+          "samples": 48,
           "time_local": "00:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -2902,28 +2902,28 @@
           }
         },
         "NO2": {
-          "value": 30.341782166667,
+          "value": 76.5829515,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 36,
-          "time_local": "00:00",
+          "samples": 64,
+          "time_local": "15:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
           "data_status": "preliminary",
           "category": {
-            "key": "moderate",
-            "label": "Umeren",
-            "rank": 2
+            "key": "polluted",
+            "label": "Zagađen",
+            "rank": 3
           }
         },
         "SO2": {
-          "value": 12.1046665,
+          "value": 14.610061283333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 36,
-          "time_local": "08:00",
-          "station_id": "38",
-          "station_name": "Niš IZJZ Niš",
+          "samples": 64,
+          "time_local": "15:00",
+          "station_id": "37",
+          "station_name": "Niš O.š. Sveti Sava",
           "data_status": "preliminary",
           "category": {
             "key": "good",
@@ -2932,11 +2932,11 @@
           }
         },
         "O3": {
-          "value": 70.892325,
+          "value": 79.178225,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 27,
-          "time_local": "04:00",
+          "samples": 48,
+          "time_local": "11:00",
           "station_id": "36",
           "station_name": "Kamenički Vis EMEP",
           "data_status": "preliminary",
@@ -2953,7 +2953,7 @@
         "38",
         "106"
       ],
-      "observation_count": 153,
+      "observation_count": 272,
       "data_status": "preliminary"
     }
   ]
