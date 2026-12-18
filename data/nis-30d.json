@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T18:05:54.596Z",
+  "generated_at_utc": "2026-12-18T21:56:51.572Z",
   "timezone": "Europe/Belgrade",
   "period_days": 30,
   "source": "SEPA / Kosava Open Data API",
@@ -2866,34 +2866,34 @@
         "key": "extreme",
         "label": "Izuzetno zagađen",
         "rank": 5,
-        "pollutant": "PM2.5",
-        "value": 182.40166666667,
-        "station_id": "37"
+        "pollutant": "PM10",
+        "value": 334.83666666667,
+        "station_id": "38"
       },
       "pollutants": {
         "PM10": {
-          "value": 239.30483333333,
+          "value": 334.83666666667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 57,
-          "time_local": "18:00",
-          "station_id": "37",
-          "station_name": "Niš O.š. Sveti Sava",
+          "samples": 69,
+          "time_local": "21:00",
+          "station_id": "38",
+          "station_name": "Niš IZJZ Niš",
           "data_status": "preliminary",
           "category": {
-            "key": "very-polluted",
-            "label": "Veoma zagađen",
-            "rank": 4
+            "key": "extreme",
+            "label": "Izuzetno zagađen",
+            "rank": 5
           }
         },
         "PM2.5": {
-          "value": 182.40166666667,
+          "value": 234.77333333333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 57,
-          "time_local": "01:00",
-          "station_id": "37",
-          "station_name": "Niš O.š. Sveti Sava",
+          "samples": 69,
+          "time_local": "21:00",
+          "station_id": "38",
+          "station_name": "Niš IZJZ Niš",
           "data_status": "preliminary",
           "category": {
             "key": "extreme",
@@ -2905,7 +2905,7 @@
           "value": 87.569373833333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 76,
+          "samples": 92,
           "time_local": "18:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -2920,7 +2920,7 @@
           "value": 58.375401083333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 75,
+          "samples": 91,
           "time_local": "11:00",
           "station_id": "37",
           "station_name": "Niš O.š. Sveti Sava",
@@ -2935,7 +2935,7 @@
           "value": 80.21895,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 57,
+          "samples": 69,
           "time_local": "17:00",
           "station_id": "36",
           "station_name": "Kamenički Vis EMEP",
@@ -2953,7 +2953,7 @@
         "38",
         "106"
       ],
-      "observation_count": 322,
+      "observation_count": 390,
       "data_status": "preliminary"
     }
   ]
