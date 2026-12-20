@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T20:02:12.121Z",
+  "generated_at_utc": "2026-12-20T23:31:10.932Z",
   "timezone": "Europe/Belgrade",
   "period_days": 7,
   "source": "SEPA / Kosava Open Data API",
@@ -644,7 +644,7 @@
           "value": 219.02166666667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 63,
+          "samples": 72,
           "time_local": "20:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -659,7 +659,7 @@
           "value": 113.54383333333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 63,
+          "samples": 72,
           "time_local": "09:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -674,7 +674,7 @@
           "value": 68.902658,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 84,
+          "samples": 94,
           "time_local": "20:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -689,7 +689,7 @@
           "value": 15.577662333333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 84,
+          "samples": 95,
           "time_local": "18:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -704,7 +704,7 @@
           "value": 74.112030537923,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 63,
+          "samples": 70,
           "time_local": "13:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
@@ -722,7 +722,7 @@
         "38",
         "106"
       ],
-      "observation_count": 357,
+      "observation_count": 403,
       "data_status": "preliminary"
     }
   ]
