@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T10:47:58.251Z",
+  "generated_at_utc": "2026-12-20T16:07:46.231Z",
   "timezone": "Europe/Belgrade",
   "period_days": 30,
   "source": "SEPA / Kosava Open Data API",
@@ -2875,7 +2875,7 @@
           "value": 163.02666666667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 36,
+          "samples": 51,
           "time_local": "09:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -2890,7 +2890,7 @@
           "value": 113.54383333333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 36,
+          "samples": 51,
           "time_local": "09:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -2905,7 +2905,7 @@
           "value": 55.327444333333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 48,
+          "samples": 68,
           "time_local": "00:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -2920,7 +2920,7 @@
           "value": 14.475757316667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 48,
+          "samples": 68,
           "time_local": "10:00",
           "station_id": "37",
           "station_name": "Niš O.š. Sveti Sava",
@@ -2932,13 +2932,13 @@
           }
         },
         "O3": {
-          "value": 71.4476,
+          "value": 74.112030537923,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 36,
-          "time_local": "02:00",
-          "station_id": "36",
-          "station_name": "Kamenički Vis EMEP",
+          "samples": 51,
+          "time_local": "13:00",
+          "station_id": "106",
+          "station_name": "Niš Dimitrija Leka",
           "data_status": "preliminary",
           "category": {
             "key": "acceptable",
@@ -2953,7 +2953,7 @@
         "38",
         "106"
       ],
-      "observation_count": 204,
+      "observation_count": 289,
       "data_status": "preliminary"
     }
   ]
