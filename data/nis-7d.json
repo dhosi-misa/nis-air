@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T15:11:42.599Z",
+  "generated_at_utc": "2026-12-21T22:37:50.168Z",
   "timezone": "Europe/Belgrade",
   "period_days": 7,
   "source": "SEPA / Kosava Open Data API",
@@ -635,31 +635,31 @@
         "key": "very-polluted",
         "label": "Veoma zagađen",
         "rank": 4,
-        "pollutant": "PM2.5",
-        "value": 108.72,
+        "pollutant": "PM10",
+        "value": 254.52666666667,
         "station_id": "38"
       },
       "pollutants": {
         "PM10": {
-          "value": 148.65416666667,
+          "value": 254.52666666667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 51,
-          "time_local": "01:00",
+          "samples": 72,
+          "time_local": "19:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
           "data_status": "preliminary",
           "category": {
-            "key": "polluted",
-            "label": "Zagađen",
-            "rank": 3
+            "key": "very-polluted",
+            "label": "Veoma zagađen",
+            "rank": 4
           }
         },
         "PM2.5": {
           "value": 108.72,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 51,
+          "samples": 72,
           "time_local": "01:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -674,7 +674,7 @@
           "value": 74.982491833333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 67,
+          "samples": 86,
           "time_local": "08:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -689,7 +689,7 @@
           "value": 17.319974466667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 68,
+          "samples": 96,
           "time_local": "08:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -704,7 +704,7 @@
           "value": 79.026171021542,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 51,
+          "samples": 72,
           "time_local": "13:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
@@ -722,7 +722,7 @@
         "38",
         "106"
       ],
-      "observation_count": 288,
+      "observation_count": 398,
       "data_status": "preliminary"
     }
   ]
