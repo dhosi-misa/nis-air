@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T01:26:21.089Z",
+  "generated_at_utc": "2026-12-24T08:48:59.656Z",
   "timezone": "Europe/Belgrade",
   "period_days": 30,
   "source": "SEPA / Kosava Open Data API",
@@ -2875,7 +2875,7 @@
           "value": 34.483166666667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 9,
+          "samples": 30,
           "time_local": "00:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -2890,7 +2890,7 @@
           "value": 30.0515,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 9,
+          "samples": 30,
           "time_local": "00:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -2902,11 +2902,11 @@
           }
         },
         "NO2": {
-          "value": 14.761211666667,
+          "value": 24.596705833333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 12,
-          "time_local": "00:00",
+          "samples": 40,
+          "time_local": "09:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
           "data_status": "preliminary",
@@ -2917,11 +2917,11 @@
           }
         },
         "SO2": {
-          "value": 15.193809789022,
+          "value": 19.783967570623,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 12,
-          "time_local": "02:00",
+          "samples": 39,
+          "time_local": "03:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
           "data_status": "preliminary",
@@ -2932,11 +2932,11 @@
           }
         },
         "O3": {
-          "value": 48.990856742859,
+          "value": 56.59984442393,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 9,
-          "time_local": "01:00",
+          "samples": 30,
+          "time_local": "09:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
           "data_status": "preliminary",
@@ -2953,7 +2953,7 @@
         "38",
         "106"
       ],
-      "observation_count": 51,
+      "observation_count": 169,
       "data_status": "preliminary"
     }
   ]
