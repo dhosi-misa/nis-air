@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T10:26:47.814Z",
+  "generated_at_utc": "2026-12-25T17:42:46.676Z",
   "timezone": "Europe/Belgrade",
   "period_days": 30,
   "source": "SEPA / Kosava Open Data API",
@@ -2875,7 +2875,7 @@
           "value": 146.57666666667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 36,
+          "samples": 57,
           "time_local": "00:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
@@ -2890,7 +2890,7 @@
           "value": 124.11666666667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 36,
+          "samples": 57,
           "time_local": "00:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
@@ -2902,13 +2902,13 @@
           }
         },
         "NO2": {
-          "value": 40.122784107463,
+          "value": 41.815994,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 46,
-          "time_local": "11:00",
-          "station_id": "106",
-          "station_name": "Niš Dimitrija Leka",
+          "samples": 74,
+          "time_local": "13:00",
+          "station_id": "38",
+          "station_name": "Niš IZJZ Niš",
           "data_status": "preliminary",
           "category": {
             "key": "moderate",
@@ -2920,7 +2920,7 @@
           "value": 23.22362355,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 47,
+          "samples": 75,
           "time_local": "01:00",
           "station_id": "36",
           "station_name": "Kamenički Vis EMEP",
@@ -2935,7 +2935,7 @@
           "value": 39.36135,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 36,
+          "samples": 57,
           "time_local": "02:00",
           "station_id": "36",
           "station_name": "Kamenički Vis EMEP",
@@ -2953,7 +2953,7 @@
         "38",
         "106"
       ],
-      "observation_count": 201,
+      "observation_count": 320,
       "data_status": "preliminary"
     }
   ]
