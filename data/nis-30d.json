@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T19:43:48.133Z",
+  "generated_at_utc": "2026-12-27T23:50:05.892Z",
   "timezone": "Europe/Belgrade",
   "period_days": 30,
   "source": "SEPA / Kosava Open Data API",
@@ -62,7 +62,7 @@
           "value": 17.937333333333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 72,
+          "samples": 66,
           "time_local": "20:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
@@ -77,7 +77,7 @@
           "value": 13.889,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 72,
+          "samples": 66,
           "time_local": "20:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
@@ -92,7 +92,7 @@
           "value": 21.485055166667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 96,
+          "samples": 88,
           "time_local": "15:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -104,11 +104,11 @@
           }
         },
         "SO2": {
-          "value": 11.400826551835,
+          "value": 10.974637675762,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 96,
-          "time_local": "01:00",
+          "samples": 88,
+          "time_local": "02:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
           "data_status": "preliminary",
@@ -122,7 +122,7 @@
           "value": 44.90745,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 71,
+          "samples": 65,
           "time_local": "23:00",
           "station_id": "36",
           "station_name": "Kamenički Vis EMEP",
@@ -140,7 +140,7 @@
         "38",
         "106"
       ],
-      "observation_count": 407,
+      "observation_count": 373,
       "data_status": "preliminary"
     },
     {
@@ -2875,7 +2875,7 @@
           "value": 66.728666666667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 63,
+          "samples": 72,
           "time_local": "18:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
@@ -2890,7 +2890,7 @@
           "value": 61.4295,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 63,
+          "samples": 72,
           "time_local": "18:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
@@ -2905,7 +2905,7 @@
           "value": 39.555583833333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 83,
+          "samples": 95,
           "time_local": "18:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -2917,11 +2917,11 @@
           }
         },
         "SO2": {
-          "value": 10.79470847249,
+          "value": 11.666859297355,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 84,
-          "time_local": "18:00",
+          "samples": 96,
+          "time_local": "21:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
           "data_status": "preliminary",
@@ -2935,7 +2935,7 @@
           "value": 62.559875,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 63,
+          "samples": 72,
           "time_local": "15:00",
           "station_id": "36",
           "station_name": "Kamenički Vis EMEP",
@@ -2953,7 +2953,7 @@
         "38",
         "106"
       ],
-      "observation_count": 356,
+      "observation_count": 407,
       "data_status": "preliminary"
     }
   ]
