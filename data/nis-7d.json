@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T09:30:20.444Z",
+  "generated_at_utc": "2026-12-29T17:58:01.724Z",
   "timezone": "Europe/Belgrade",
   "period_days": 7,
   "source": "SEPA / Kosava Open Data API",
@@ -632,20 +632,50 @@
       "date": "2026-12-29",
       "date_label": "utorak, 29. decembar",
       "indicator": {
-        "key": "very-polluted",
-        "label": "Veoma zagađen",
-        "rank": 4,
-        "pollutant": "PM2.5",
-        "value": 114.483,
+        "key": "extreme",
+        "label": "Izuzetno zagađen",
+        "rank": 5,
+        "pollutant": "PM10",
+        "value": 276.84,
         "station_id": "38"
       },
       "pollutants": {
         "PM10": {
-          "value": 131.02666666667,
+          "value": 276.84,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 33,
-          "time_local": "00:00",
+          "samples": 57,
+          "time_local": "18:00",
+          "station_id": "38",
+          "station_name": "Niš IZJZ Niš",
+          "data_status": "preliminary",
+          "category": {
+            "key": "extreme",
+            "label": "Izuzetno zagađen",
+            "rank": 5
+          }
+        },
+        "PM2.5": {
+          "value": 191.105,
+          "unit": "ug.m-3",
+          "aggregation": "maksimum z dostupnih satnih sredina tog dana",
+          "samples": 57,
+          "time_local": "18:00",
+          "station_id": "38",
+          "station_name": "Niš IZJZ Niš",
+          "data_status": "preliminary",
+          "category": {
+            "key": "extreme",
+            "label": "Izuzetno zagađen",
+            "rank": 5
+          }
+        },
+        "NO2": {
+          "value": 60.259538166667,
+          "unit": "ug.m-3",
+          "aggregation": "maksimum z dostupnih satnih sredina tog dana",
+          "samples": 76,
+          "time_local": "16:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
           "data_status": "preliminary",
@@ -655,44 +685,14 @@
             "rank": 3
           }
         },
-        "PM2.5": {
-          "value": 114.483,
+        "SO2": {
+          "value": 18.490584883333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 33,
-          "time_local": "01:00",
-          "station_id": "38",
-          "station_name": "Niš IZJZ Niš",
-          "data_status": "preliminary",
-          "category": {
-            "key": "very-polluted",
-            "label": "Veoma zagađen",
-            "rank": 4
-          }
-        },
-        "NO2": {
-          "value": 26.649885166667,
-          "unit": "ug.m-3",
-          "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 44,
-          "time_local": "00:00",
+          "samples": 76,
+          "time_local": "13:00",
           "station_id": "37",
           "station_name": "Niš O.š. Sveti Sava",
-          "data_status": "preliminary",
-          "category": {
-            "key": "moderate",
-            "label": "Umeren",
-            "rank": 2
-          }
-        },
-        "SO2": {
-          "value": 12.0964112,
-          "unit": "ug.m-3",
-          "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 44,
-          "time_local": "09:00",
-          "station_id": "36",
-          "station_name": "Kamenički Vis EMEP",
           "data_status": "preliminary",
           "category": {
             "key": "good",
@@ -701,18 +701,18 @@
           }
         },
         "O3": {
-          "value": 55.5009,
+          "value": 63.10185,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 32,
-          "time_local": "09:00",
+          "samples": 56,
+          "time_local": "17:00",
           "station_id": "36",
           "station_name": "Kamenički Vis EMEP",
           "data_status": "preliminary",
           "category": {
-            "key": "good",
-            "label": "Dobar",
-            "rank": 0
+            "key": "acceptable",
+            "label": "Prihvatljiv",
+            "rank": 1
           }
         }
       },
@@ -722,7 +722,7 @@
         "38",
         "106"
       ],
-      "observation_count": 186,
+      "observation_count": 322,
       "data_status": "preliminary"
     }
   ]
