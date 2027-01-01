@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T16:42:57.212Z",
+  "generated_at_utc": "2027-01-01T22:43:41.766Z",
   "timezone": "Europe/Belgrade",
   "period_days": 30,
   "source": "SEPA / Kosava Open Data API",
@@ -54,16 +54,16 @@
         "label": "Izuzetno zagađen",
         "rank": 5,
         "pollutant": "PM2.5",
-        "value": 165.63333333333,
+        "value": 149.91666666667,
         "station_id": "38"
       },
       "pollutants": {
         "PM10": {
-          "value": 185.75833333333,
+          "value": 162.21333333333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 72,
-          "time_local": "00:00",
+          "samples": 69,
+          "time_local": "02:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
           "data_status": "preliminary",
@@ -74,11 +74,11 @@
           }
         },
         "PM2.5": {
-          "value": 165.63333333333,
+          "value": 149.91666666667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 72,
-          "time_local": "00:00",
+          "samples": 69,
+          "time_local": "02:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
           "data_status": "preliminary",
@@ -92,7 +92,7 @@
           "value": 37.9615005,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 96,
+          "samples": 92,
           "time_local": "09:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -107,7 +107,7 @@
           "value": 54.330526,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 95,
+          "samples": 91,
           "time_local": "19:00",
           "station_id": "36",
           "station_name": "Kamenički Vis EMEP",
@@ -122,7 +122,7 @@
           "value": 77.243075,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 72,
+          "samples": 69,
           "time_local": "14:00",
           "station_id": "36",
           "station_name": "Kamenički Vis EMEP",
@@ -140,7 +140,7 @@
         "38",
         "106"
       ],
-      "observation_count": 407,
+      "observation_count": 390,
       "data_status": "preliminary"
     },
     {
@@ -2875,7 +2875,7 @@
           "value": 197.82833333333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 54,
+          "samples": 72,
           "time_local": "00:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -2890,7 +2890,7 @@
           "value": 159.30833333333,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 54,
+          "samples": 72,
           "time_local": "00:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -2902,11 +2902,11 @@
           }
         },
         "NO2": {
-          "value": 46.677948166667,
+          "value": 52.646196166667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 72,
-          "time_local": "01:00",
+          "samples": 96,
+          "time_local": "20:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
           "data_status": "preliminary",
@@ -2920,7 +2920,7 @@
           "value": 16.530794416667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 72,
+          "samples": 95,
           "time_local": "01:00",
           "station_id": "37",
           "station_name": "Niš O.š. Sveti Sava",
@@ -2935,7 +2935,7 @@
           "value": 80.40515,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 53,
+          "samples": 71,
           "time_local": "17:00",
           "station_id": "36",
           "station_name": "Kamenički Vis EMEP",
@@ -2953,7 +2953,7 @@
         "38",
         "106"
       ],
-      "observation_count": 305,
+      "observation_count": 406,
       "data_status": "preliminary"
     }
   ]
