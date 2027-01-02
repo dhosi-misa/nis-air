@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-02T11:27:25.367Z",
+  "generated_at_utc": "2027-01-02T18:21:03.515Z",
   "timezone": "Europe/Belgrade",
   "period_days": 7,
   "source": "SEPA / Kosava Open Data API",
@@ -644,7 +644,7 @@
           "value": 137.6235,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 39,
+          "samples": 60,
           "time_local": "01:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -659,7 +659,7 @@
           "value": 107.968,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 39,
+          "samples": 60,
           "time_local": "04:00",
           "station_id": "38",
           "station_name": "Niš IZJZ Niš",
@@ -674,7 +674,7 @@
           "value": 36.392333483378,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 50,
+          "samples": 78,
           "time_local": "01:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
@@ -689,7 +689,7 @@
           "value": 8.5162296166667,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 52,
+          "samples": 80,
           "time_local": "07:00",
           "station_id": "37",
           "station_name": "Niš O.š. Sveti Sava",
@@ -701,11 +701,11 @@
           }
         },
         "O3": {
-          "value": 78.849533716838,
+          "value": 81.588158543905,
           "unit": "ug.m-3",
           "aggregation": "maksimum z dostupnih satnih sredina tog dana",
-          "samples": 37,
-          "time_local": "09:00",
+          "samples": 58,
+          "time_local": "18:00",
           "station_id": "106",
           "station_name": "Niš Dimitrija Leka",
           "data_status": "preliminary",
@@ -722,7 +722,7 @@
         "38",
         "106"
       ],
-      "observation_count": 217,
+      "observation_count": 336,
       "data_status": "preliminary"
     }
   ]
